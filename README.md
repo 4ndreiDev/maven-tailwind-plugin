@@ -1,7 +1,7 @@
-# Maven Tailwind Plugin
+<img src=".github/banner.svg" width="100%" alt="Maven Tailwind Plugin: Tailwind CSS v4 without Node.js">
 
-[![Maven Central](https://img.shields.io/maven-central/v/io.github.4ndreidev/tailwind-maven-plugin)](https://central.sonatype.com/artifact/io.github.4ndreidev/tailwind-maven-plugin)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.4ndreidev/tailwind-maven-plugin?labelColor=1f1740&color=00743c)](https://central.sonatype.com/artifact/io.github.4ndreidev/tailwind-maven-plugin)
+[![License: MIT](https://img.shields.io/badge/license-MIT-00743c?labelColor=1f1740)](LICENSE)
 
 Compile Tailwind CSS v4 as part of your Maven build, without installing Node.js or npm. It works with Spring Boot and any other Maven project that serves static files.
 
